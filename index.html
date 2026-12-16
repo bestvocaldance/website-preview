@@ -3607,7 +3607,8 @@ const WED_MONTH = "2026년 12월";
 const WED_LINEUP = [
   { date: "2026-12-02", agency: "A2O 엔터테인먼트", image: 0 },
   { date: "2026-12-09", agency: "뉴킷스튜디오 엔터테인먼트", image: 1 },
-  { date: "2026-12-16", agency: "비웨이브 엔터테인먼트", image: 2 },
+  // 12월 16일 일정은 원장님 확인으로 12월 18일 오후 6시로 변경.
+  { date: "2026-12-18", agency: "비웨이브 엔터테인먼트", image: 2 },
   { date: "2026-12-23", agency: "에스투 엔터테인먼트", image: 3 },
 ];
 const WED_LOGOS = [
@@ -3621,7 +3622,7 @@ function WedAudition() {
   const items = WED_LINEUP.map(x => {
     const d = new Date(x.date + "T00:00:00");
     const lg = (typeof BVD_AGENCY_LOGOS !== "undefined" ? BVD_AGENCY_LOGOS : []).find(l => l.name === x.logo);
-    return { ...x, md: `${d.getMonth()+1}.${d.getDate()}`, done: d < today, src: WED_LOGOS[x.image] || lg?.src };
+    return { ...x, md: `${d.getMonth()+1}.${d.getDate()}`, weekday: d.toLocaleDateString("en-US", { weekday: "short" }).toUpperCase(), done: d < today, src: WED_LOGOS[x.image] || lg?.src };
   });
   return (
     <section id="wed-audition" className="wed-sec" data-screen-label="Wednesday Audition" style={{scrollMarginTop:80}}>
@@ -3634,7 +3635,7 @@ function WedAudition() {
         <ol className="wed-grid">
           {items.map((x,i) => (
             <li key={i} className={x.done ? "wed-card is-done" : "wed-card"}>
-              <span className="wed-date">{x.md} <small>WED</small></span>
+              <span className="wed-date">{x.md} <small>{x.weekday}</small></span>
               {x.src && <span className="wed-logo"><img src={x.src} alt={x.agency + " 로고"} loading="lazy" /></span>}
               <strong className="wed-agency">{x.agency}</strong>
               <span className={x.done ? "wed-badge done" : "wed-badge"}>{x.done ? "진행 완료" : "예정"}</span>
@@ -3643,7 +3644,7 @@ function WedAudition() {
         </ol>
         <div className="wed-info">
           <div><b>참여 대상</b><span>BVD 오디션반 수강생 누구나<br/><small>방학특강 수강생도 특강 기간(2026.12.28~2027.01.28) 중 매주 수요일 본원에서 진행되는 모든 오디션에 참여할 수 있습니다.</small></span></div>
-          <div><b>시간·장소</b><span>오후 7시 · 본원 6층 스위트홀</span></div>
+          <div><b>시간·장소</b><span>오후 7시 (12.18 비웨이브는 오후 6시)<br/>본원 6층 스위트홀</span></div>
           <div><b>진행</b><span>BVD 1차 오디션 → 합격 시 기획사 본사 2차</span></div>
         </div>
         <div className="wed-actions">
