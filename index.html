@@ -1,7 +1,8 @@
-<script>if(location.hostname==='bestvocal.co.kr'||location.hostname==='www.bestvocal.co.kr'){location.replace('https://bvdstudio.co.kr'+location.pathname);}</script>
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<meta charset="UTF-8" />
+<script>if(location.hostname==='bestvocal.co.kr'||location.hostname==='www.bestvocal.co.kr'){location.replace('https://bvdstudio.co.kr'+location.pathname);}</script>
 <script>
 // Deep links keep their explicit destination; ordinary and ad entries start at top.
 if (!location.hash && 'scrollRestoration' in history) history.scrollRestoration = 'manual';
@@ -44,7 +45,6 @@ window.addEventListener('pageshow', function () {
   }, true);
 })();
 </script>
-<meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>베스트보컬앤댄스 | 광교·상현역 보컬·댄스·오디션 학원</title>
 <meta name="description" content="베스트보컬앤댄스(베스트보컬&amp;댄스) 공식 홈페이지. 광교·상현역 보컬·댄스·아이돌 오디션 학원으로, SM엔터테인먼트 15년 전속 프로듀서 원장이 직접 운영합니다. 수업 안내, 시설 소개, 온라인 상담 신청을 확인하세요.">
@@ -58,20 +58,34 @@ window.addEventListener('pageshow', function () {
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": ["EducationalOrganization", "LocalBusiness"],
+  "@type": [
+    "EducationalOrganization",
+    "LocalBusiness"
+  ],
   "name": "베스트보컬&댄스",
-  "alternateName": ["베스트보컬앤댄스", "베스트보컬", "베스트보컬학원", "Best Vocal & Dance"],
-  "sameAs": ["https://www.instagram.com/bestvocalndance/", "https://www.youtube.com/@BestVocal"],
+  "alternateName": [
+    "베스트보컬앤댄스",
+    "베스트보컬",
+    "베스트보컬학원",
+    "Best Vocal & Dance"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/bestvocalndance/",
+    "https://www.youtube.com/@BestVocal",
+    "https://blog.naver.com/bestvocal_",
+    "https://map.naver.com/p/entry/place/32999433"
+  ],
   "url": "https://bvdstudio.co.kr/",
   "telephone": "+82-31-215-7770",
-  "description": "용인 상현역 아이돌 오디션, 보컬 트레이닝, K-POP 댄스, 초등학생 댄스, 예고 및 예대 입시 전문학원",
+  "description": "광교 상현역 인근에서 초등 K-POP 댄스, 청소년·성인 취미 보컬과 댄스, 1:1 보컬, 아이돌 오디션 및 예고·예대 입시 과정을 운영합니다.",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "광교중앙로 308 S타워 6층",
     "addressLocality": "용인시 수지구",
     "addressRegion": "경기도",
     "addressCountry": "KR"
-  }
+  },
+  "@id": "https://bvdstudio.co.kr/#academy"
 }
 </script>
    
@@ -2837,7 +2851,21 @@ html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 <script src="winter-class.js?v=20261108b"></script>
 </head>
 <body>
-<div id="root"></div>
+<div id="root">
+  <main class="wrap" style="padding-block:clamp(36px,9vh,96px);max-width:760px;line-height:1.8;word-break:keep-all">
+    <p style="color:#b6a5ff;font-weight:700">광교 · 상현역</p>
+    <h1 style="font-size:clamp(26px,5vw,44px);margin:12px 0">베스트보컬&amp;댄스</h1>
+    <p>초등학생은 K-POP 안무와 리듬을, 청소년과 성인은 취미로 보컬과 댄스를 배울 수 있어요. 아이돌 오디션과 예고·예대 입시를 준비하는 학생을 위한 전문 과정도 운영합니다.</p>
+    <nav aria-label="수업 안내" style="display:flex;flex-wrap:wrap;gap:12px 24px;margin:24px 0;color:#c2b5ff;font-weight:700">
+      <a href="/programs.html">보컬·댄스 교육과정 ↗</a>
+      <a href="/audition.html">아이돌 오디션반 ↗</a>
+      <a href="/consult.html">상담 신청 ↗</a>
+    </nav>
+    <p>경기도 용인시 수지구 광교중앙로 308 S타워 6층<br>
+      <a href="tel:0312157770">전화 031-215-7770</a> · <a href="https://blog.naver.com/bestvocal_">네이버 블로그</a>
+    </p>
+  </main>
+</div>
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
